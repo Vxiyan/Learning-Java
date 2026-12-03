@@ -120,5 +120,4 @@ This project is intentionally written while learning Java. Areas being practiced
 
 ## Author
 
-**Vxiyan**  
-[GitHub Profile](https://github.com/Vxiyan)
+[**Vxiyan**](https://github.com/Vxiyan)
