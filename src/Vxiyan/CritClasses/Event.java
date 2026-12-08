@@ -67,7 +67,7 @@ public abstract class Event {
      * </ul>
      */
     protected Map<String, Object> events = new HashMap<>();
-
+    protected Map<String, String> eventData = new HashMap<>();
     /**
      * Constructs an Event of the given type and pre-populates the
      * {@link #events} map with the corresponding data set.
@@ -99,14 +99,14 @@ public abstract class Event {
             events.put("ancient_totem", "grab");
             events.put("portal", "stayaway");
             events.put("snail", "RUN");
-
+        // Need to fix the other events and test.
         } else if (this.eventType == type.POLYPATH) {
-            // Event format: "Name" → String[] of option descriptions
-            events.put("three_tunnels", new String[]{
-                    "left path leads to gold",
-                    "middle path triggers a trap",
-                    "right path goes back"
-            });
+            // Event format: "Name" → eventData Map of option descriptions
+            events.put("three_tunnels", eventData);{
+                    eventData.put("left path", "gold");
+                    eventData.put("middle path", "trap");
+                    eventData.put("right path", "nil");
+            };
             events.put("four_doors", new String[]{
                     "red door burns",
                     "blue door floods",

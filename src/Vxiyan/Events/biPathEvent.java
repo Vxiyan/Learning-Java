@@ -28,10 +28,10 @@ public class biPathEvent extends Event {
                 Loggy.println("You successfully passed the event.");
             } else {
                 Loggy.println("You failed the event and took some damage.");
-                player.damage(Randy.randRange(0.0, 15.0));
+                player.damage(Randy.randRange(0.0, 10.0));
             }
         } else {
-            Loggy.println("Event " + eventName + " failed to process. DATA: " + eventData);
+            throw new RuntimeException("Event " + eventName + " failed to process. DATA: " + eventData);
         }
     }
 }
